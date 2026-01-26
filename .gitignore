@@ -1,0 +1,14 @@
+# Frontend
+frontend/index.html
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Model weights & caches
+.cache/
+*.pt
+*.safetensors
