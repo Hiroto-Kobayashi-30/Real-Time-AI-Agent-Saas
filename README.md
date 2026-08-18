@@ -79,8 +79,3 @@ Simply open `http://localhost:8000` in your browser. Click the **Microphone** ic
 
 ---
 *Developed for production-ready AI Voice SaaS demonstrations.*
-
-## 🤝 Let’s Connect
-- **📧 Email:** [hassanaiengineer@gmail.com](mailto:hassanaiengineer@gmail.com)
-- **🔗 LinkedIn:** [Hassan Khan](https://www.linkedin.com/in/hassan-khan-4961b722b/)
-- **🔗 Upwork:** [Hassan K. on Upwork](https://www.upwork.com/freelancers/~016ca6a619d9683838)
